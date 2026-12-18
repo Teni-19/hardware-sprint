@@ -1,0 +1,6 @@
+# Simulation output (regenerated every run, never commit)
+*.vcd
+*.vvp
+*.log
+work/
+csrc/
