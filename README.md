@@ -19,7 +19,7 @@ Status key: ⬜ Not started · 🟨 In progress · ✅ Done
 
 | Module | Topic | Dates | Folder | Status |
 |---|---|---|---|---|
-| M01 | Verilog for Beginners | Dec 21–22 | [m01/](m01/) | ⬜ |
+| M01 | Verilog for Beginners | Dec 21–22 | [m01/](m01/) | 🟨 |
 | M02 | Combinational Logic | Dec 23 | [m02/](m02/) | ⬜ |
 | M03 | Sequential Logic, Blocking & Resets | Dec 23–29 | [m03/](m03/) | ⬜ |
 | M04 | ALU Spec & RTL | Dec 29 – Jan 4 | [m04/](m04/) | ⬜ |
