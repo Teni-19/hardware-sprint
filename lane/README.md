@@ -1,3 +1,3 @@
-# Lane · Computer Architecture (R1-R5 · Jan 11-27)
+# Lane · Computer Architecture (R1-R5 · Jan 8-26)
 
 Work for this module goes here.
