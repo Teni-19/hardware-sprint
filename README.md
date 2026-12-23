@@ -12,6 +12,7 @@ By **Feb 2, 2027**:
 * Finish all 6 core modules and ship a tested ALU with a self-checking testbench (Jan 7).
 * Build a RISC-V (RV32I) core for my lane: single-cycle datapath → 5-stage pipeline → hazards and forwarding, plus a cache study (Jan 26).
 * Have this repo readable to a recruiter in 30 seconds, and start Summer 2027 internship applications.
+* All code within this repo is fully written and revised by me
 
 ## Modules
 
