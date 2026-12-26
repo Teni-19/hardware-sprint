@@ -1,4 +1,4 @@
-module shift3_blockingtest(
+module shift3_nonblockingtest(
   input clk,  
   input d,
   output reg q1,
