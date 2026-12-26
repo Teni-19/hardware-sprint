@@ -1,4 +1,4 @@
-module 4bitshiftreg (
+module shift4 (
     input clk,
     input areset,  // async active-high reset to zero
     input load,

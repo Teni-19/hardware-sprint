@@ -15,3 +15,22 @@
 ## Joining, Shifting & Rotating Bits
 * Can use the `{}` aka the concatenation operator to jon bits together which is applicable for entering new bits or full adders1. 
 * Often used for joining bits together, shifting in a new bit, or imitating a rotate by moving certain bits
+* `=` vs `<=`, the difference between the two is how they are executed
+  *  `=` finishes the line before the next one starts
+  * `<=` reads right hand first and updates everything all together and is used in clocked blocks
+
+## Creating a Testbench
+* A testbench is responsible for declaring the signals, plugging in the design, making the clock, driving the inputs, and recording the results
+  * It is responsible for providing fake inputs to tets the circuit which HDL Bits already had pre programmed
+* Every input is **reg** and ever
+* Use of `negedge` to change the inputs before the next rising edge where the circuit will usually act on
+* `#` means wait, it allows time between when a signal is sent, for example a clock might use this 
+
+### Non-blocking ([code](shift3_nonblockingtest.v))
+![Waveform with =>](shift3_nonblocking.png)
+
+### Blocking ([code](shift3_blockingtest.v))
+![Waveform with =>](shift3_nonblocking.png)
+
+## Things Learned & Mistakes
+* Pay attention to clock timing and how certain elements behave with negative and positive clock timing
