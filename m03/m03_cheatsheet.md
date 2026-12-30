@@ -22,7 +22,7 @@
 ## Creating a Testbench
 * A testbench is responsible for declaring the signals, plugging in the design, making the clock, driving the inputs, and recording the results
   * It is responsible for providing fake inputs to tets the circuit which HDL Bits already had pre programmed
-* Every input is **reg** and ever
+* Every input is **reg** and every out put is a **wire**
 * Use of `negedge` to change the inputs before the next rising edge where the circuit will usually act on
 * `#` means wait, it allows time between when a signal is sent, for example a clock might use this 
 
@@ -32,5 +32,15 @@
 ### Blocking ([code](shift3_blockingtest.v))
 ![Waveform with =>](shift3_nonblocking.png)
 
+
+## Synchronous D-Flip Flop ([code](sync_dflipflop.v))
+![Waveform for synchronous d flip flop](sync_dflipflop.png)
+
+## Asynchronous D-Flip Flop ([code](async_dflipflop.v))
+![Waveform for asynchronous d flip flop](async_dflipflop.png)
+
+
+
 ## Things Learned & Mistakes
 * Pay attention to clock timing and how certain elements behave with negative and positive clock timing
+* Remember that the difference between async and sync is that one acts without the clock and the other acts with it 
