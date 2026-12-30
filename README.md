@@ -22,8 +22,8 @@ Status key: ⬜ Not started · 🟨 In progress · ✅ Done
 |-|-|-|-|-|
 |M01|Verilog for Beginners|Dec 21|[m01/](m01/)|✅|
 |M02|Combinational Logic|Dec 22|[m02/](m02/)|✅|
-|M03|Sequential Logic, Blocking \& Resets|Dec 22–28|[m03/](m03/)|🟨|
-|M04|ALU Spec \& RTL|Dec 28–30|[m04/](m04/)|⬜|
+|M03|Sequential Logic, Blocking \& Resets|Dec 22–28|[m03/](m03/)|✅|
+|M04|ALU Spec \& RTL|Dec 28–30|[m04/](m04/)|🟨|
 |M05|Testbench \& Debug|Jan 4–5|[m05/](m05/)|⬜|
 |M06|Interview Reps + Ship the ALU|Jan 6–7|[m06/](m06/)|⬜|
 |R1|Single-Cycle Datapath|Jan 8–11|[lane/](lane/)|⬜|
